@@ -23,3 +23,33 @@
 | 10.76      | M15    | 4    |       | 4    |
 | 11.45      | I5     |      |       |      |
 | 12.01      | M16    | 5    | 32    |      |
+
+# VIIRS channels
+## Radiance 
+Units (W m^-2 sr^-1 μm^-1), except DNB
+DNB units (W cm^-2 sr^-1)
+All channels contain radiance values. DNB radiance only.
+## brightness temperature
+Units (K)
+  * I04
+  * I05
+  * M12
+  * M13
+  * M14
+  * M15
+  * M16
+## Reflectance
+  * I01
+  * I02
+  * I03
+  * M01
+  * M02
+  * M03
+  * M04
+  * M05
+  * M06
+  * M07
+  * M08
+  * M09
+  * M10
+  * M11
